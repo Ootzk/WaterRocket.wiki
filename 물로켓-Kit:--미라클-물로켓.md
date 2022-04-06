@@ -3,6 +3,15 @@
 ## 설명서
 [미라클 물로켓 설명서](https://www.koreadcofficestore.co.kr/board/board.html?code=yks0061_data1&board_cate=&num1=999996&num2=00000&type=v&&s_id=&stext=&ssubject=&shname=&scontent=&sbrand=&sgid=&datekey=&branduid=&lock=N)
 
+## 필요 공구
+- 칼
+- 가위
+- 송곳
+- 절연테이프
+- 투명테이프
+- 펜(위치 표시용 등)
+- 줄자
+
 ## 시리즈 구성
 ![image](https://user-images.githubusercontent.com/30234176/161981495-5439a40e-4931-4a09-b186-6319bbf21347.png)  
 실제로는 M12000 2개를 쿠팡에서 15,000에 구입 가능하며, 앞으로는 일반 PET병(나랑드 사이다) + M4000 ~ M8000 또는 3D 프린터 자체제작을 주로 사용할 듯.  
